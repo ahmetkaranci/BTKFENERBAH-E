@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fenerbahçe SK - Ana Sayfa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000B41; /* Koyu lacivert */
+            color: #FFFFFF;
+        }
+        .fener-yellow {
+            color: #FBBF24; /* Fenerbahçe Sarısı */
+        }
+        .fener-blue {
+            color: #00529C; /* Fenerbahçe Laciverti */
+        }
+        .bg-fener-yellow {
+            background-color: #FBBF24;
+        }
+        .bg-fener-blue {
+            background-color: #00529C;
+        }
+        .border-fener-yellow {
+            border-color: #FBBF24;
+        }
+        .header-gradient {
+            background: linear-gradient(to bottom, #000B41, #000d52);
+        }
+        .card-bg {
+            background-color: #001760;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header-gradient sticky top-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/tr/8/86/Fenerbah%C3%A7e_SK_logo.png" alt="Fenerbahçe Logo" class="h-12 w-12 sm:h-16 sm:w-16" onerror="this.onerror=null;this.src='https://placehold.co/64x64/000B41/FBBF24?text=FB';">
+                    <span class="text-xl sm:text-3xl font-extrabold text-white tracking-tight">FENERBAHÇE</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-gray-200 hover:fener-yellow transition duration-300">Haberler</a>
+                    <a href="#" class="text-gray-200 hover:fener-yellow transition duration-300">Fikstür</a>
+                    <a href="#" class="text-gray-200 hover:fener-yellow transition duration-300">Takım</a>
+                    <a href="#" class="text-gray-200 hover:fener-yellow transition duration-300">Fenerium</a>
+                    <a href="#" class="bg-fener-yellow text-fener-blue font-bold px-4 py-2 rounded-full hover:bg-yellow-300 transition duration-300">Üye Ol</a>
+                </div>
+                <div class="md:hidden">
+                    <!-- Mobil menü butonu -->
+                    <button class="text-white">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-[60vh] min-h-[400px] flex items-center justify-center text-center text-white" style="background-image: url('https://placehold.co/1920x1080/001760/FFFFFF?text=Stadyum+G%C3%B6r%C3%BCnt%C3%BCs%C3%BC'); background-size: cover; background-position: center; background-blend-mode: overlay; background-color: rgba(0, 23, 96, 0.7);">
+        <div class="z-10 p-4">
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold drop-shadow-lg leading-tight">
+                FENERBAHÇE
+            </h1>
+            <p class="mt-4 text-xl sm:text-3xl font-bold fener-yellow drop-shadow-md">
+                SARI LACİVERT, ŞAMPİYON FENER!
+            </p>
+            <a href="#" class="mt-8 inline-block bg-fener-yellow text-fener-blue font-bold px-8 py-3 rounded-full text-lg hover:bg-yellow-300 transition duration-300 transform hover:scale-105">
+                Bilet Al
+            </a>
+        </div>
+    </section>
+
+    <!-- Ana İçerik Alanı -->
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Son Haberler -->
+        <section id="haberler" class="mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-8 fener-yellow tracking-wide">SON HABERLER</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Haber Kartı 1 -->
+                <div class="card-bg rounded-lg shadow-xl overflow-hidden transform hover:-translate-y-2 transition duration-500">
+                    <img src="https://placehold.co/600x400/00529C/FFFFFF?text=Ma%C3%A7+G%C3%BCn%C3%BC" alt="Haber 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs fener-yellow font-semibold">FUTBOL A TAKIM</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-white">Takımımız Zorlu Deplasmandan 3 Puanla Döndü</h3>
+                        <p class="text-gray-300 text-sm mb-4">Fenerbahçe, Süper Lig'in 12. haftasında deplasmanda rakibini 2-0 mağlup etti.</p>
+                        <a href="#" class="font-medium text-fener-yellow hover:text-yellow-300">Devamını Oku &rarr;</a>
+                    </div>
+                </div>
+                <!-- Haber Kartı 2 -->
+                <div class="card-bg rounded-lg shadow-xl overflow-hidden transform hover:-translate-y-2 transition duration-500">
+                    <img src="https://placehold.co/600x400/FBBF24/000B41?text=Transfer" alt="Haber 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs fener-yellow font-semibold">TRANSFER</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-white">Yeni Yıldızımız İmzayı Attı!</h3>
+                        <p class="text-gray-300 text-sm mb-4">Takımımız, dünyaca ünlü forvet oyuncusu ile 3 yıllık sözleşme imzaladı.</p>
+                        <a href="#" class="font-medium text-fener-yellow hover:text-yellow-300">Detaylar &rarr;</a>
+                    </div>
+                </div>
+                <!-- Haber Kartı 3 -->
+                <div class="card-bg rounded-lg shadow-xl overflow-hidden transform hover:-translate-y-2 transition duration-500">
+                    <img src="https://placehold.co/600x400/000B41/FFFFFF?text=Antrenman" alt="Haber 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs fener-yellow font-semibold">GÜNCEL</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-white">Avrupa Maçı Hazırlıkları Tam Gaz Sürüyor</h3>
+                        <p class="text-gray-300 text-sm mb-4">Ekibimiz, Samandıra Can Bartu Tesisleri'nde yaptığı antrenmanla hazırlıklarına devam etti.</p>
+                        <a href="#" class="font-medium text-fener-yellow hover:text-yellow-300">Fotoğraflar &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Yaklaşan Maç -->
+        <section id="fikstur" class="bg-fener-blue rounded-lg shadow-xl p-8 sm:p-12 text-center mb-16">
+            <h2 class="text-3xl font-extrabold text-white mb-2">YAKLAŞAN MAÇ</h2>
+            <p class="text-lg text-fener-yellow font-semibold mb-6">SÜPER LİG 13. HAFTA</p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-around space-y-6 sm:space-y-0">
+                <!-- Ev Sahibi -->
+                <div class="flex flex-col items-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/tr/8/86/Fenerbah%C3%A7e_SK_logo.png" alt="Fenerbahçe Logo" class="h-24 w-24 mb-3" onerror="this.onerror=null;this.src='https://placehold.co/96x96/000B41/FBBF24?text=FB';">
+                    <span class="text-2xl font-bold text-white">FENERBAHÇE</span>
+                </div>
+                
+                <!-- Maç Bilgisi -->
+                <div class="flex flex-col items-center">
+                    <span class="text-5xl font-extrabold fener-yellow mb-2">VS</span>
+                    <span class="text-white text-xl font-medium">20 Kasım Pazar</span>
+                    <span class="text-white text-lg">20:00</span>
+                    <span class="text-gray-300 text-sm mt-1">Ülker Stadyumu</span>
+                </div>
+                
+                <!-- Deplasman -->
+                <div class="flex flex-col items-center">
+                    <img src="https://placehold.co/96x96/FFFFFF/000000?text=RAK%C4%B0P" alt="Rakip Logo" class="h-24 w-24 mb-3 rounded-full bg-white">
+                    <span class="text-2xl font-bold text-white">RAKİP TAKIM</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Oyuncu Kadrosu -->
+        <section id="takim" class="mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-8 fener-yellow tracking-wide">ÖNE ÇIKAN OYUNCULAR</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 text-center">
+                <!-- Oyuncu 1 -->
+                <div class="card-bg p-4 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/200x200/FFFFFF/000B41?text=Oyuncu+1" alt="Oyuncu 1" class="w-32 h-32 rounded-full mx-auto border-4 border-fener-yellow object-cover">
+                    <h4 class="text-xl font-bold mt-4 text-white">Edin Džeko</h4>
+                    <p class="text-fener-yellow">Forvet</p>
+                </div>
+                <!-- Oyuncu 2 -->
+                <div class="card-bg p-4 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/200x200/FFFFFF/000B41?text=Oyuncu+2" alt="Oyuncu 2" class="w-32 h-32 rounded-full mx-auto border-4 border-fener-yellow object-cover">
+                    <h4 class="text-xl font-bold mt-4 text-white">Dušan Tadić</h4>
+                    <p class="text-fener-yellow">Orta Saha</p>
+                </div>
+                <!-- Oyuncu 3 -->
+                <div class="card-bg p-4 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/200x200/FFFFFF/000B41?text=Oyuncu+3" alt="Oyuncu 3" class="w-32 h-32 rounded-full mx-auto border-4 border-fener-yellow object-cover">
+                    <h4 class="text-xl font-bold mt-4 text-white">Fred</h4>
+                    <p class="text-fener-yellow">Orta Saha</p>
+                </div>
+                <!-- Oyuncu 4 -->
+                <div class="card-bg p-4 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/200x200/FFFFFF/000B41?text=Oyuncu+4" alt="Oyuncu 4" class="w-32 h-32 rounded-full mx-auto border-4 border-fener-yellow object-cover">
+                    <h4 class="text-xl font-bold mt-4 text-white">Sebastian Szymański</h4>
+                    <p class="text-fener-yellow">Orta Saha</p>
+                </div>
+                <!-- Oyuncu 5 -->
+                <div class="card-bg p-4 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/200x200/FFFFFF/000B41?text=Oyuncu+5" alt="Oyuncu 5" class="w-32 h-32 rounded-full mx-auto border-4 border-fener-yellow object-cover">
+                    <h4 class="text-xl font-bold mt-4 text-white">Dominik Livaković</h4>
+                    <p class="text-fener-yellow">Kaleci</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="header-gradient border-t border-fener-blue mt-16">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-gray-400">
+            <div class="flex justify-center space-x-6 mb-4">
+                <!-- Sosyal Medya İkonları (Placeholder) -->
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.772-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" /></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.148 3.225-1.664 4.771-4.919 4.919-1.266.058-1.647.07-4.85.07s-3.584-.012-4.85-.07c-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.646-.07-4.85s.012-3.584.07-4.85C2.28 3.855 3.723 2.309 6.974 2.163 8.24 2.175 8.62 2.163 12 2.163zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.053.014 8.333 0 8.741 0 12s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24s3.667-.014 4.947-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.947s-.014-3.667-.072-4.947c-.196-4.354-2.617-6.78-6.979-6.98C15.667.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z" clip-rule="evenodd" /></svg>
+                </a>
+            </div>
+            <p class="text-sm">&copy; 2025 Fenerbahçe Spor Kulübü. Tüm hakları saklıdır.</p>
+            <p class="text-xs mt-2">Bu site resmi bir Fenerbahçe sitesi değildir, yalnızca tanıtım amacıyla oluşturulmuştur.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
